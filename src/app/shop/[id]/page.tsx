@@ -96,7 +96,6 @@ function ProductPageContent({ params }: ProductPageProps) {
                                 { name: "Shop", id: "/shop" }
                             ]}
                             brandName="0 Kills Club"
-                            button={{ text: "Cart", onClick: () => setCartOpen(true) }}
                         />
                     </div>
                     <main className="min-h-screen flex items-center justify-center pt-20">
@@ -129,7 +128,6 @@ function ProductPageContent({ params }: ProductPageProps) {
                                 { name: "Shop", id: "/shop" }
                             ]}
                             brandName="0 Kills Club"
-                            button={{ text: "Cart", onClick: () => setCartOpen(true) }}
                         />
                     </div>
                     <main className="min-h-screen flex items-center justify-center pt-20">
@@ -169,7 +167,6 @@ function ProductPageContent({ params }: ProductPageProps) {
                             { name: "Home", id: "/" },
                             { name: "Shop", id: "/shop" },
                         ]}
-                        button={{ text: "Cart", onClick: () => setCartOpen(true) }}
                     />
                 </div>
                 <div id="product-detail-card" data-section="product-detail-card">
@@ -211,11 +208,10 @@ function ProductPageContent({ params }: ProductPageProps) {
                 <div id="footer" data-section="footer">
                     <FooterLogoEmphasis
                         columns={[
-                            { items: [{ label: "Home", href: "#home" }, { label: "Legends", href: "#about" }, { label: "Stats", href: "#metrics" }] },
-                            { items: [{ label: "Fails", href: "#features" }, { label: "Fans", href: "#testimonials" }, { label: "FAQ", href: "#faq" }] }
+                            { items: [{ label: "Home", href: "/#home" }, { label: "Legends", href: "/#about" }, { label: "Stats", href: "/#metrics" }] },
+                            { items: [{ label: "Fails", href: "/#features" }, { label: "Fans", href: "/#testimonials" }, { label: "FAQ", href: "/#faq" }] }
                         ]}
                         logoText="0 Kills Club"
-                        useInvertedBackground={false}
                     />
                 </div>
             </ReactLenis>
