@@ -30,10 +30,10 @@ export default function BlogPage() {
                     <NavbarStyleApple
                         navItems={[
                             { name: "Home", id: "/" },
-                            { name: "Legends", id: "about" },
-                            { name: "Stats", id: "metrics" },
-                            { name: "Fails", id: "features" },
-                            { name: "Fans", id: "testimonials" },
+                            { name: "Legends", id: "/#about" },
+                            { name: "Stats", id: "/#metrics" },
+                            { name: "Fails", id: "/#features" },
+                            { name: "Fans", id: "/#testimonials" },
                         ]}
                         brandName="0 Kills Club"
                     />
@@ -62,21 +62,20 @@ export default function BlogPage() {
                         columns={[
                             {
                                 items: [
-                                    { label: "Home", href: "#home" },
-                                    { label: "Legends", href: "#about" },
-                                    { label: "Stats", href: "#metrics" },
+                                    { label: "Home", href: "/#home" },
+                                    { label: "Legends", href: "/#about" },
+                                    { label: "Stats", href: "/#metrics" },
                                 ],
                             },
                             {
                                 items: [
-                                    { label: "Fails", href: "#features" },
-                                    { label: "Fans", href: "#testimonials" },
-                                    { label: "FAQ", href: "#faq" },
+                                    { label: "Fails", href: "/#features" },
+                                    { label: "Fans", href: "/#testimonials" },
+                                    { label: "FAQ", href: "/#faq" },
                                 ],
                             },
                         ]}
                         logoText="0 Kills Club"
-                        useInvertedBackground={false}
                     />
                 </div>
             </ReactLenis>
