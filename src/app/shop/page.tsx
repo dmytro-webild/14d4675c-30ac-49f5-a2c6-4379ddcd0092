@@ -63,7 +63,6 @@ export default function ShopPage() {
                                 { name: "Shop", id: "/shop" }
                             ]}
                             brandName="0 Kills Club"
-                            button={{ text: "Cart", onClick: () => setCartOpen(true) }}
                         />
                     </div>
                     <main className="min-h-screen flex items-center justify-center pt-20">
@@ -95,7 +94,6 @@ export default function ShopPage() {
                             { name: "Shop", id: "/shop" }
                         ]}
                         brandName="0 Kills Club"
-                        button={{ text: "Cart", onClick: () => setCartOpen(true) }}
                     />
                 </div>
                 <div id="product-catalog" data-section="product-catalog">
@@ -127,11 +125,10 @@ export default function ShopPage() {
                 <div id="footer" data-section="footer">
                     <FooterLogoEmphasis
                         columns={[
-                            { items: [{ label: "Home", href: "#home" }, { label: "Legends", href: "#about" }, { label: "Stats", href: "#metrics" }] },
-                            { items: [{ label: "Fails", href: "#features" }, { label: "Fans", href: "#testimonials" }, { label: "FAQ", href: "#faq" }] }
+                            { items: [{ label: "Home", href: "/#home" }, { label: "Legends", href: "/#about" }, { label: "Stats", href: "/#metrics" }] },
+                            { items: [{ label: "Fails", href: "/#features" }, { label: "Fans", href: "/#testimonials" }, { label: "FAQ", href: "/#faq" }] }
                         ]}
                         logoText="0 Kills Club"
-                        useInvertedBackground={false}
                     />
                 </div>
             </ReactLenis>
